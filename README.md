@@ -37,7 +37,7 @@ yapay-zeka-asistan-/
 
 ```bash
 # 1. Repoyu klonla
-git clone https://github.com/efeysk/yapay-zeka-asistan-.git
+git clone https://github.com/efeysk/yz-asistan.git
 cd yapay-zeka-asistan-
 
 # 2. Herhangi bir statik sunucu ile aç
@@ -113,5 +113,5 @@ MIT License — dilediğiniz gibi kullanabilirsiniz.
 
 ## 💬 İletişim
 
-- Discord: lefenders
+- Discord: hashmetmeab
 - Github: efeysk
